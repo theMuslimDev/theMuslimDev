@@ -20,12 +20,12 @@ communications, and the odd tool I end up building because I needed it.
 - [hubshelf](https://github.com/theMuslimDev/hubshelf): I got tired of
   shuffling ML checkpoints between machines, so now the Hugging Face Hub is the
   source of truth, with a git-style CLI on top.
-- [claims-map](https://github.com/theMuslimDev/claims-map): a Claude Code skill
-  that checks whether a paper actually says the same thing in its abstract,
-  body and conclusion. Consistency, not correctness.
 - [pair-review](https://github.com/theMuslimDev/pair-review): code review where
   the AI that wrote the change walks me through it, hunk by hunk, and I'm the
   only one who gets to say whether it's good.
+- [claims-map](https://github.com/theMuslimDev/claims-map): a Claude Code skill
+  that checks whether a paper actually says the same thing in its abstract,
+  body and conclusion. Consistency, not correctness.
 - More on the way.
 
 Most of the older repos here are from my iOS days. If you want to know what I'm
